@@ -1,0 +1,72 @@
+:root {
+    --primary: #2563eb;
+    --dark: #1a2332;
+    --danger: #ef4444;
+    --success: #22c55e;
+    --light: #f8fafc;
+}
+
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    background-color: #f0f2f5; 
+    margin: 0; 
+    color: #333;
+}
+
+nav { 
+    background-color: var(--dark); 
+    color: white; 
+    padding: 10px 40px; 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.container { 
+    background: white; 
+    margin: 30px auto; 
+    max-width: 1100px; 
+    padding: 30px; 
+    border-radius: 12px; 
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08); 
+}
+
+.view { display: none; }
+.view.active { display: block; }
+
+.search-section { 
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 25px; 
+}
+
+#mainSearchInput { 
+    width: 100%; 
+    padding: 12px; 
+    border: 2px solid #e2e8f0; 
+    border-radius: 6px; 
+    font-size: 1rem;
+}
+
+table { width: 100%; border-collapse: collapse; margin-top: 10px; border: 1px solid #e2e8f0; }
+th { text-align: left; background: #f8f9fa; padding: 15px; border-bottom: 2px solid #edf2f7; color: var(--dark); }
+td { padding: 15px; border-bottom: 1px solid #edf2f7; }
+tr:hover { background-color: #f9fafb; }
+
+.btn { padding: 10px 20px; border: none; border-radius: 6px; cursor: pointer; color: white; font-weight: 600; transition: 0.2s; }
+.btn-search { background: var(--primary); width: fit-content; }
+.btn-edit { background: var(--primary); font-size: 0.85rem; padding: 6px 12px; margin-right: 5px; }
+.btn-delete { background: var(--danger); font-size: 0.85rem; padding: 6px 12px; }
+.nav-btn { background: transparent; border: 1px solid white; margin-left: 10px; }
+.nav-btn:hover { background: white; color: var(--dark); }
+.btn:active { transform: scale(0.98); }
+
+.form-group { margin-bottom: 20px; }
+label { display: block; margin-bottom: 8px; font-weight: 600; color: var(--dark); }
+input { width: 100%; padding: 10px; border: 2px solid #e2e8f0; border-radius: 6px; box-sizing: border-box; }
+input:focus { border-color: var(--primary); outline: none; }
+.error-box { color: var(--danger); font-size: 0.9em; display: none; margin-top: 8px; font-weight: bold; }
+
+.total-cell { font-weight: bold; color: var(--dark); }
